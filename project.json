@@ -1,0 +1,27 @@
+{
+  "overview": "A premium dark luxury tattoo studio website with cinematic black/dark gray UI, neon red and electric blue glowing accents, smooth animations, and a mobile-first design. Features a fullscreen hero, gallery showcase, artist profiles, services, testimonials, booking form with WhatsApp redirect, and contact section.",
+  "features": [
+    "Fullscreen hero with Ink Your Story headline and WhatsApp floating button",
+    "Featured tattoo gallery grid with hover zoom animations",
+    "Professional artist profile cards with Instagram links",
+    "Services section with 5 service cards",
+    "Glassmorphism testimonial cards with star ratings",
+    "Premium booking form with WhatsApp redirect",
+    "Google Maps contact section",
+    "Sticky transparent navbar with smooth scrolling",
+    "Neon glowing buttons and premium loading animation",
+    "Fully mobile responsive design"
+  ],
+  "category": "marketing-showcase",
+  "tags": [
+    "tattoo",
+    "studio",
+    "luxury",
+    "dark",
+    "cinematic",
+    "premium",
+    "portfolio",
+    "booking"
+  ],
+  "last_updated": "2026-05-19T03:50:10.307Z"
+}
